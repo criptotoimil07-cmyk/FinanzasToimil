@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finanzas Personales, Inversiones y Estrategias de Ahorro. Aprende a manejar tu dinero con nosotros.">
+    <title>FinanzasGrow | Tu Guía Financiera</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        :root {
+            --primary-color: #0f4c75;
+            --secondary-color: #3282b8;
+            --accent-color: #bbe1fa;
+            --text-dark: #1b262c;
+            --text-light: #f0f0f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #f9f9f9;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* --- CABECERA --- */
+        header {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- HERO (PORTADA) --- */
+        .hero {
+            background: linear-gradient(rgba(15, 76, 117, 0.8), rgba(15, 76, 117, 0.8)), url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #205e86;
+        }
+
+        /* --- SECCIÓN DE CONTENIDO (MENÚS) --- */
+        .topics {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+
+        .grid-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .card-content p {
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        /* --- ARTÍCULOS DETALLADOS (EJEMPLO DE CONTENIDO) --- */
+        .article-section {
+            padding: 4rem 0;
+            background-color: white;
+        }
+
+        .article-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .article-text {
+            flex: 2;
+        }
+
+        .article-sidebar {
+            flex: 1;
+            background: #f4f4f4;
+            padding: 1.5rem;
+            border-radius: 8px;
+            height: fit-content;
+        }
+
+        /* Placeholder para anuncios (Importante para AdSense) */
+        .ad-space {
+            background-color: #ddd;
+            width: 100%;
+            height: 250px; /* Altura estándar para rectangular */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            margin-bottom: 1rem;
+            border: 1px dashed #999;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; } /* Menú simple para móvil */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">FinanzasGrow</div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#presupuesto">Presupuesto</a></li>
+                    <li><a href="#inversiones">Inversiones</a></li>
+                    <li><a href="#ahorro">Ahorro</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Domina tu Futuro Financiero</h1>
+            <p>Aprende estrategias probadas para gestionar tu dinero, invertir wisely y alcanzar la libertad financiera.</p>
+            <a href="#articulos" class="btn">Empezar a Leer</a>
+        </div>
+    </section>
+
+    <!-- Sección de Tarjetas (Menú de Temas) -->
+    <section class="topics">
+        <div class="container">
+            <h2 class="section-title">Explora los Temas Financieros</h2>
+            <div class="grid-content">
+                <!-- Tarjeta 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Presupuesto">
+                    <div class="card-content">
+                        <h3>Gestión de Presupuesto</h3>
+                        <p>Aprende a elaborar un presupuesto que te permita gastar menos de lo que ganas y ahorrar para el futuro.</p>
+                        <a href="#presupuesto" style="color: var(--secondary-color); font-weight: bold;">Leer más &rarr;</a>
+                    </div>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Inversiones">
+                    <div class="card-content">
+                        <h3>Inversiones y Bolsa</h3>
+                        <p>Una introducción suave al mundo de las inversiones. Aprende sobre ETFs, acciones y bonos.</p>
+                        <a href="#inversiones" style="color: var(--secondary-color); font-weight: bold;">Leer más &rarr;</a>
+                    </div>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1565514020176-dbf227791267?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Ahorro">
+                    <div class="card-content">
+                        <h3>Estrategias de Ahorro</h3>
+                        <p> Técnicas para ahorrar dinero en tu vida diaria sin sacrificar tu calidad de vida.</p>
+                        <a href="#ahorro" style="color: var(--secondary-color); font-weight: bold;">Leer más &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Artículo Largo (Contenido de Calidad) -->
+    <section id="articulos" class="article-section">
+        <div class="container">
+            <h2 class="section-title">Guía Completa: Cómo crear un Presupuesto Efectivo</h2>
+            <div class="article-container">
+                <!-- Contenido Principal -->
+                <div class="article-text">
+                    <p style="margin-bottom: 1rem;"><strong>El primer paso hacia la libertad financiera</strong> es saber exactamente a dónde va tu dinero cada mes. Muchas personas trabajan duro, pero no saben dónde termina su salario.</p>
+                    
+                    <h3>1. Calcula tus ingresos netos</h3>
+                    <p style="margin-bottom: 1rem;">No counts gross income, but what actually hits your bank account after taxes and deductions. Esta es tu base real.</p>
+                    
+                    <h3>2. Lista tus gastos fijos</h3>
+                    <p style="margin-bottom: 1rem;">Incluye alquiler, hipoteca, préstamos, seguros y suscripciones. Estos son los gastos que no puedes evitar y que deben pagarse primero.</p>
+
+                    <h3>3. La Regla 50/30/20</h3>
+                    <p style="margin-bottom: 1rem;">Una metodología popular sugiere dividir tus gastos así: 50% para necesidades (comida, vivienda), 30% para deseos (ocio, entretenimiento) y 20% para ahorros y pago de deudas.</p>
+
+                    <p>Mantener este equilibrio te permitirá dormir tranquilo por las noches y ver crecer tu cuenta de ahorros.</p>
+                </div>
+                
+                <!-- Barra Lateral (Espacio para Anuncio AdSense) -->
+                <aside class="article-sidebar">
+                    <h3>Artículos Populares</h3>
+                    <ul style="margin-top: 1rem; margin-bottom: 2rem;">
+                        <li style="margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 5px;"><a href="#">¿Qué es un fondo indexado?</a></li>
+                        <li style="margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 5px;"><a href="#">Cómo empezar en crypto</a></li>
+                        <li style="margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 5px;"><a href="#">Errores comunes al invertir</a></li>
+                    </ul>
+                    
+                    <!-- ESPACIO PARA ANUNCIO (Aquí Google Insertará tu anuncio) -->
+                    <div class="ad-space">
+                        ESPACIO PARA PUBLICIDAD (336x280)
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 FinanzasGrow. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">
+                <a href="#">Política de Privacidad</a> | <a href="#">Términos de Uso</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
